@@ -9,7 +9,7 @@ using System.Threading.Tasks;
 namespace Microsoft.Extensions.AI;
 
 internal sealed class OpenAIChatClientMetadata(string provider, Uri endpoint, string? modelId)
-        : ChatClientMetadata(provider, endpoint, modelId)
+    : ChatClientMetadata(provider, endpoint, modelId)
 {
     private const int MaxMetadataCacheEntries = 1000;
     private static readonly ConcurrentDictionary<string, ChatModelMetadata> _metadataByModelId = new();
